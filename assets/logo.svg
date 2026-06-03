@@ -1,0 +1,28 @@
+<svg width="920" height="300" viewBox="0 0 920 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="plane" x1="70" y1="46" x2="330" y2="245" gradientUnits="userSpaceOnUse">
+<stop stop-color="#10D9F4"/><stop offset=".55" stop-color="#0871E8"/><stop offset="1" stop-color="#102F9F"/>
+</linearGradient>
+<linearGradient id="word" x1="360" y1="70" x2="800" y2="205" gradientUnits="userSpaceOnUse">
+<stop stop-color="#102B68"/><stop offset=".48" stop-color="#05BFEA"/><stop offset="1" stop-color="#FF287C"/>
+</linearGradient>
+<filter id="s" x="0" y="0" width="360" height="300" filterUnits="userSpaceOnUse">
+<feDropShadow dx="0" dy="16" stdDeviation="13" flood-color="#091F4B" flood-opacity=".18"/>
+</filter>
+</defs>
+<g filter="url(#s)">
+<path d="M309 46c15-5 30 10 24 25l-70 174c-5 13-22 17-33 7l-41-37-55 24c-16 7-31-10-22-25l37-64-72-63c-13-12-7-32 11-36L309 46z" fill="url(#plane)"/>
+<path d="M45 111h78" stroke="#0CC7EC" stroke-width="15" stroke-linecap="round"/>
+<path d="M34 153h121" stroke="#0983EA" stroke-width="15" stroke-linecap="round"/>
+<path d="M62 196h70" stroke="#FF287C" stroke-width="15" stroke-linecap="round"/>
+<path d="M153 121h52" stroke="white" stroke-opacity=".98" stroke-width="15" stroke-linecap="round"/>
+<path d="M132 164h74" stroke="white" stroke-opacity=".98" stroke-width="15" stroke-linecap="round"/>
+<rect x="153" y="109" width="96" height="88" rx="20" fill="white"/>
+<path d="M177 111c0-22 48-22 48 0" stroke="white" stroke-width="17" stroke-linecap="round"/>
+<path d="M201 137c20 0 35 15 35 34 0 28-35 52-35 52s-35-24-35-52c0-19 15-34 35-34z" fill="#FF287C"/>
+<circle cx="201" cy="168" r="10" fill="white"/>
+</g>
+<text x="365" y="120" font-family="Arial, Tahoma, sans-serif" font-size="73" font-weight="900" fill="#102B68">FOR</text>
+<text x="365" y="199" font-family="Arial, Tahoma, sans-serif" font-size="73" font-weight="900" fill="url(#word)">TO GO</text>
+<text x="365" y="255" font-family="Tahoma, Arial, sans-serif" font-size="44" font-weight="900" fill="#102B68">فور تو جو</text>
+</svg>

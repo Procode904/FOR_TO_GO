@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOR TO GO | Interactive Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <img src="assets/logo.svg" alt="FOR TO GO" />
+      <span>عرض تفاعلي</span>
+    </a>
+    <nav>
+      <button data-scroll="roles">تجربة الدخول</button>
+      <button data-scroll="mobile">التطبيق</button>
+      <button data-scroll="dashboard">داشبورد الإدارة</button>
+      <button data-scroll="features" class="filled">المزايا</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="kicker">FOR TO GO — Saudi Restaurant Delivery System</p>
+        <h1>تصميم مبدئي - لتوضيح الفكرة فقط </h1>
+        <p class="lead">تصميم واجهات عربية تفاعلية لتجربة العميل، الكاشير، المندوب، ولوحة الإدارة بنظام فروع متعددة Multi-Branch.</p>
+        <div class="hero-actions">
+          <button class="main-cta" data-scroll="roles">ابدأ تجربة التطبيق</button>
+          <button class="soft-cta" data-role="admin">عرض لوحة الإدارة</button>
+        </div>
+        <div class="hero-stats">
+          <article><b>Multi-Branch</b><span>فرعين وأكثر داخل نفس النظام</span></article>
+          <article><b>Live Demo</b><span>تبديل أدوار وتجربة شاشات</span></article>
+          <article><b>Arabic UI</b><span>خط عربي حديث وتصميم RTL</span></article>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card top">فرع الرياض <b>متاح</b></div>
+        <div class="hero-phone">
+          <div class="phone-frame">
+            <div class="notch"></div>
+            <div class="phone-screen landing-screen">
+              <img src="assets/logo.svg" class="landing-logo" alt="">
+              <img src="assets/burger.svg" class="hero-food" alt="burger">
+              <h2>اطلب من أقرب فرع</h2>
+              <p>توصيل سريع أو استلام شخصي</p>
+              <button>ابدأ الآن</button>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card bottom">طلب #FT-2190 <b>قيد التوصيل</b></div>
+      </div>
+    </section>
+
+    <section id="roles" class="roles-section">
+      <div class="section-title">
+        <span>اختيار نوع الدخول</span>
+        <h2>جرّب التطبيق حسب الدور</h2>
+      </div>
+      <div class="role-cards">
+        <button class="role-card active" data-role="customer"><strong>العميل</strong><small>طلب، دفع، تتبع</small></button>
+        <button class="role-card" data-role="cashier"><strong>الكاشير</strong><small>قبول، طباعة، تجهيز</small></button>
+        <button class="role-card" data-role="courier"><strong>المندوب</strong><small>استلام وتسليم</small></button>
+        <button class="role-card" data-role="admin"><strong>الإدارة</strong><small>داشبورد ويب</small></button>
+      </div>
+    </section>
+
+    <section id="mobile" class="simulator-section">
+      <aside class="sim-sidebar">
+        <div class="role-chip" id="activeRoleChip">تجربة العميل</div>
+        <h3 id="roleTitle">تسجيل دخول العميل</h3>
+        <p id="roleDesc">سجّل كعميل وشاهد رحلة الطلب من المنيو إلى الدفع والتتبع.</p>
+        <div id="screenTabs" class="screen-tabs"></div>
+      </aside>
+
+      <div class="device-area">
+        <div class="phone-frame big-phone">
+          <div class="notch"></div>
+          <div id="phoneScreen" class="phone-screen"></div>
+        </div>
+      </div>
+
+      <aside class="context-panel">
+        <h3>بيانات التجربة</h3>
+        <div class="mini-data">
+          <label>الفرع المختار</label>
+          <select id="branchSelect">
+            <option value="فرع الرياض - النرجس">فرع الرياض - النرجس</option>
+            <option value="فرع جدة - السلامة">فرع جدة - السلامة</option>
+          </select>
+        </div>
+        <div class="mini-data">
+          <label>حالة الطلب</label>
+          <b id="orderStatus">لم يبدأ</b>
+        </div>
+        <div class="mini-data">
+          <label>المستخدم الحالي</label>
+          <b id="currentUser">زائر</b>
+        </div>
+        <div class="activity-log" id="activityLog">
+          <strong>سجل التجربة</strong>
+          <p>اختر نوع الدخول وابدأ التفاعل.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="dashboard" class="dashboard-section">
+      <div class="section-title">
+        <span>Admin Web Dashboard</span>
+        <h2>لوحة تحكم الإدارة — Web Dashboard</h2>
+      </div>
+      <div class="dashboard-shell">
+        <aside class="dash-menu">
+          <img src="assets/app-icon.svg" alt="">
+          <button class="dash-tab active" data-dash="overview">نظرة عامة</button>
+          <button class="dash-tab" data-dash="orders">الطلبات</button>
+          <button class="dash-tab" data-dash="branches">الفروع</button>
+          <button class="dash-tab" data-dash="reports">التقارير</button>
+          <button class="dash-tab" data-dash="finance">المالية</button>
+        </aside>
+        <div class="dash-content" id="dashContent"></div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <div class="section-title">
+        <span>Scope</span>
+        <h2>المزايا الأساسية في التصميم</h2>
+      </div>
+      <div class="feature-grid">
+        <article><img src="assets/restaurant.svg" alt=""><h3>نظام فروع متعددة</h3><p>كل فرع له حساب وحالة ومنيو وطلبات وتقارير داخل نفس النظام.</p></article>
+        <article><img src="assets/meal.svg" alt=""><h3>منيو بصور واضحة</h3><p>تصنيفات وأصناف وأسعار وخيارات توصيل أو استلام شخصي.</p></article>
+        <article><img src="assets/drink.svg" alt=""><h3>دفع وتتبع</h3><p>دفع إلكتروني وتتبع الطلب مع إشعارات لحظية للعميل والمندوب.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.svg" alt="">
+    <span>prototype powered by procode</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
